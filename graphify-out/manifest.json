@@ -1,0 +1,704 @@
+{
+  "cpp/benchmarks/core_benchmark.cpp": {
+    "mtime": 1791205207.6558397,
+    "seen": 1791662031.5444267,
+    "ast_hash": "25c9c57137bda0f298940043f1c873ae",
+    "semantic_hash": "25c9c57137bda0f298940043f1c873ae"
+  },
+  "cpp/fuzz/resource_fuzz.cpp": {
+    "mtime": 1791200360.6852474,
+    "seen": 1791662031.5444305,
+    "ast_hash": "23ad668f43b6c46bcc47bebe24b79c2c",
+    "semantic_hash": "23ad668f43b6c46bcc47bebe24b79c2c"
+  },
+  "cpp/include/fleetright/evacuation_v2.hpp": {
+    "mtime": 1791452677.3201299,
+    "seen": 1791662031.5444324,
+    "ast_hash": "c05c5196df2fc3241897c3f57c4338e9",
+    "semantic_hash": "c05c5196df2fc3241897c3f57c4338e9"
+  },
+  "cpp/include/fleetright/hash.hpp": {
+    "mtime": 1791200360.847348,
+    "seen": 1791662031.5444336,
+    "ast_hash": "58c1baaac97ea8b637ee133a70a38761",
+    "semantic_hash": "58c1baaac97ea8b637ee133a70a38761"
+  },
+  "cpp/include/fleetright/planner.hpp": {
+    "mtime": 1791200360.8651078,
+    "seen": 1791662031.5444348,
+    "ast_hash": "47d893cba2bd889520a984b99212e542",
+    "semantic_hash": "47d893cba2bd889520a984b99212e542"
+  },
+  "cpp/include/fleetright/units.hpp": {
+    "mtime": 1791200360.8790283,
+    "seen": 1791662031.5444357,
+    "ast_hash": "e459e08357955a9f54cb85a6de139b63",
+    "semantic_hash": "e459e08357955a9f54cb85a6de139b63"
+  },
+  "cpp/include/fleetright/v2_contract_utils.hpp": {
+    "mtime": 1791452773.9191031,
+    "seen": 1791662031.5444367,
+    "ast_hash": "c17ba9195dd31f0412b975a2fe0c99a6",
+    "semantic_hash": "c17ba9195dd31f0412b975a2fe0c99a6"
+  },
+  "cpp/include/fleetright/verifier.hpp": {
+    "mtime": 1791200360.8927999,
+    "seen": 1791662031.5444374,
+    "ast_hash": "2c35fffe782db064ce6d7204a390dd88",
+    "semantic_hash": "2c35fffe782db064ce6d7204a390dd88"
+  },
+  "cpp/src/planner.cpp": {
+    "mtime": 1791208942.389806,
+    "seen": 1791662031.5444384,
+    "ast_hash": "521ae677add91a3266c6a1156630e5b8",
+    "semantic_hash": "521ae677add91a3266c6a1156630e5b8"
+  },
+  "cpp/src/planner_main.cpp": {
+    "mtime": 1791453661.037622,
+    "seen": 1791662031.544439,
+    "ast_hash": "947ff74c5a2e871f1c9555cb6785f388",
+    "semantic_hash": "947ff74c5a2e871f1c9555cb6785f388"
+  },
+  "cpp/src/planner_v2.cpp": {
+    "mtime": 1791454781.0166712,
+    "seen": 1791662031.5444398,
+    "ast_hash": "4faafe6eba22b8ba1b5b67db4a498929",
+    "semantic_hash": "4faafe6eba22b8ba1b5b67db4a498929"
+  },
+  "cpp/src/verifier.cpp": {
+    "mtime": 1791207914.7820082,
+    "seen": 1791662031.5444407,
+    "ast_hash": "bf1eb052b7cbfb92894e493c90db841a",
+    "semantic_hash": "bf1eb052b7cbfb92894e493c90db841a"
+  },
+  "cpp/src/verifier_main.cpp": {
+    "mtime": 1791453661.0390723,
+    "seen": 1791662031.5444415,
+    "ast_hash": "084a708990657aff266501b6d1dbd92f",
+    "semantic_hash": "084a708990657aff266501b6d1dbd92f"
+  },
+  "cpp/src/verifier_v2.cpp": {
+    "mtime": 1791454781.0456717,
+    "seen": 1791662031.5444424,
+    "ast_hash": "be1bd62c47f42eb2f49b6e13eb66c17d",
+    "semantic_hash": "be1bd62c47f42eb2f49b6e13eb66c17d"
+  },
+  "cpp/tests/core_test.cpp": {
+    "mtime": 1791454785.8517814,
+    "seen": 1791662031.5444431,
+    "ast_hash": "5ebca1c030286c06f705f10854c62ab2",
+    "semantic_hash": "5ebca1c030286c06f705f10854c62ab2"
+  },
+  "docs/evidence/phase1-kind-2026-10-08.json": {
+    "mtime": 1791462529.8859751,
+    "seen": 1791662031.5444438,
+    "ast_hash": "127aadbf7e120a5ae4117ee680e27f99",
+    "semantic_hash": "127aadbf7e120a5ae4117ee680e27f99"
+  },
+  "migrations/001_control_plane.sql": {
+    "mtime": 1791391854.7464595,
+    "seen": 1791662031.5444443,
+    "ast_hash": "19721d61152da5841f25f5cdfe73b9b5",
+    "semantic_hash": "19721d61152da5841f25f5cdfe73b9b5"
+  },
+  "migrations/002_execution_journal.sql": {
+    "mtime": 1791439436.3395605,
+    "seen": 1791662031.5444453,
+    "ast_hash": "bc9a836b575006994f0975eb7551d248",
+    "semantic_hash": "bc9a836b575006994f0975eb7551d248"
+  },
+  "pyproject.toml": {
+    "mtime": 1791396172.7939048,
+    "seen": 1791662031.5444458,
+    "ast_hash": "5ac2c972ff6028d59005ad74aa34b02b",
+    "semantic_hash": "5ac2c972ff6028d59005ad74aa34b02b"
+  },
+  "python/fleetright/__init__.py": {
+    "mtime": 1791193975.5656652,
+    "seen": 1791662031.5444465,
+    "ast_hash": "868df8d33107806dacc19c93e678e37f",
+    "semantic_hash": "868df8d33107806dacc19c93e678e37f"
+  },
+  "python/fleetright/api.py": {
+    "mtime": 1791471285.235373,
+    "seen": 1791662031.5444472,
+    "ast_hash": "f8750a113daf88ba88a076dcb64d98cb",
+    "semantic_hash": "f8750a113daf88ba88a076dcb64d98cb"
+  },
+  "python/fleetright/baselines.py": {
+    "mtime": 1791213328.9259412,
+    "seen": 1791662031.5444477,
+    "ast_hash": "8d57e3f2682f143acc55fe9ecfc681ae",
+    "semantic_hash": "8d57e3f2682f143acc55fe9ecfc681ae"
+  },
+  "python/fleetright/benchmark.py": {
+    "mtime": 1791207852.1283755,
+    "seen": 1791662031.5444489,
+    "ast_hash": "78aafc1da7ec1b3d96ed8eb3297f7409",
+    "semantic_hash": "78aafc1da7ec1b3d96ed8eb3297f7409"
+  },
+  "python/fleetright/characterize.py": {
+    "mtime": 1791212214.113774,
+    "seen": 1791662031.5444496,
+    "ast_hash": "8f519b588fb4a1fc4261ba618fc769b0",
+    "semantic_hash": "8f519b588fb4a1fc4261ba618fc769b0"
+  },
+  "python/fleetright/contracts.py": {
+    "mtime": 1791454644.9655082,
+    "seen": 1791662031.54445,
+    "ast_hash": "fb396df8b96a80a79716dcbe4506f4a9",
+    "semantic_hash": "fb396df8b96a80a79716dcbe4506f4a9"
+  },
+  "python/fleetright/control.py": {
+    "mtime": 1791446132.0078583,
+    "seen": 1791662031.5444505,
+    "ast_hash": "152ff833698bcd3bfb40c8bc76c4c164",
+    "semantic_hash": "152ff833698bcd3bfb40c8bc76c4c164"
+  },
+  "python/fleetright/execution.py": {
+    "mtime": 1791646133.5216086,
+    "seen": 1791662031.5444512,
+    "ast_hash": "ec3c0fe31f422c1665c24db18dd7cc21",
+    "semantic_hash": "ec3c0fe31f422c1665c24db18dd7cc21"
+  },
+  "python/fleetright/experiment.py": {
+    "mtime": 1791213026.7257226,
+    "seen": 1791662031.5444522,
+    "ast_hash": "4f5eccb9fbf0a88b453e6d2cffc74f63",
+    "semantic_hash": "4f5eccb9fbf0a88b453e6d2cffc74f63"
+  },
+  "python/fleetright/forecast.py": {
+    "mtime": 1791397669.7351816,
+    "seen": 1791662031.5444527,
+    "ast_hash": "48dee3fcb98955935b43c272eccb5993",
+    "semantic_hash": "48dee3fcb98955935b43c272eccb5993"
+  },
+  "python/fleetright/oracle.py": {
+    "mtime": 1791200506.0227072,
+    "seen": 1791662031.5444534,
+    "ast_hash": "7e8205849a691d5198a23a308f48048d",
+    "semantic_hash": "7e8205849a691d5198a23a308f48048d"
+  },
+  "python/fleetright/profiles.py": {
+    "mtime": 1791200506.0227072,
+    "seen": 1791662031.5444539,
+    "ast_hash": "01172a47f0f58e3f199ce47fc5148cbf",
+    "semantic_hash": "01172a47f0f58e3f199ce47fc5148cbf"
+  },
+  "python/fleetright/reconciler.py": {
+    "mtime": 1791650329.445295,
+    "seen": 1791662031.5444546,
+    "ast_hash": "5565f25edaf924442f6ba6f5e4ee463b",
+    "semantic_hash": "5565f25edaf924442f6ba6f5e4ee463b"
+  },
+  "python/fleetright/scenario.py": {
+    "mtime": 1791203607.5976515,
+    "seen": 1791662031.5444555,
+    "ast_hash": "38e67427b9fafca105d8389214fb5348",
+    "semantic_hash": "38e67427b9fafca105d8389214fb5348"
+  },
+  "python/fleetright/simulator.py": {
+    "mtime": 1791200506.0227072,
+    "seen": 1791662031.544456,
+    "ast_hash": "de7f6ccadac82c137ab6a0e8606fc5d9",
+    "semantic_hash": "de7f6ccadac82c137ab6a0e8606fc5d9"
+  },
+  "python/fleetright/telemetry.py": {
+    "mtime": 1791210379.7757719,
+    "seen": 1791662031.5444567,
+    "ast_hash": "668bea54f9b096098aa55e3bf491824e",
+    "semantic_hash": "668bea54f9b096098aa55e3bf491824e"
+  },
+  "python/fleetright/traces.py": {
+    "mtime": 1791200506.0227072,
+    "seen": 1791662031.5444572,
+    "ast_hash": "7898340b6e68d8f0872474fd77dca7dd",
+    "semantic_hash": "7898340b6e68d8f0872474fd77dca7dd"
+  },
+  "python/fleetright/units.py": {
+    "mtime": 1791200506.0227072,
+    "seen": 1791662031.544458,
+    "ast_hash": "4de74f58a37593c72c5465d484e25b79",
+    "semantic_hash": "4de74f58a37593c72c5465d484e25b79"
+  },
+  "python/fleetright/workload_controller.py": {
+    "mtime": 1791640925.7418928,
+    "seen": 1791662031.5444584,
+    "ast_hash": "81fa355bf5bbdc9aef0ecab6f64db315",
+    "semantic_hash": "81fa355bf5bbdc9aef0ecab6f64db315"
+  },
+  "python/tests/test_contracts_oracle.py": {
+    "mtime": 1791204956.126617,
+    "seen": 1791662031.5444593,
+    "ast_hash": "7b38a6c92710e19f058811f253264959",
+    "semantic_hash": "7b38a6c92710e19f058811f253264959"
+  },
+  "python/tests/test_evacuation_v2.py": {
+    "mtime": 1791471285.232373,
+    "seen": 1791662031.5444598,
+    "ast_hash": "c17bb705e0bd54f72910e29e37212fd9",
+    "semantic_hash": "c17bb705e0bd54f72910e29e37212fd9"
+  },
+  "python/tests/test_prompt2a_control_api.py": {
+    "mtime": 1791660793.822259,
+    "seen": 1791662031.5444605,
+    "ast_hash": "16bf0dd6e5fb53626e69470419d85006",
+    "semantic_hash": "16bf0dd6e5fb53626e69470419d85006"
+  },
+  "python/tests/test_prompt2a_forecast.py": {
+    "mtime": 1791398252.6494987,
+    "seen": 1791662031.544461,
+    "ast_hash": "6b55bc29059f6ae1602644c4e5827290",
+    "semantic_hash": "6b55bc29059f6ae1602644c4e5827290"
+  },
+  "python/tests/test_prompt2b_execution_targets.py": {
+    "mtime": 1791647251.1254215,
+    "seen": 1791662031.5444617,
+    "ast_hash": "019874568c05e3ec4a17e9399299c3dd",
+    "semantic_hash": "019874568c05e3ec4a17e9399299c3dd"
+  },
+  "python/tests/test_prompt2b_journal.py": {
+    "mtime": 1791644963.7637045,
+    "seen": 1791662031.5444639,
+    "ast_hash": "dfb50b7c557666a062da7dcd4f14b328",
+    "semantic_hash": "dfb50b7c557666a062da7dcd4f14b328"
+  },
+  "python/tests/test_telemetry_profiles.py": {
+    "mtime": 1791211186.7278256,
+    "seen": 1791662031.5444643,
+    "ast_hash": "ce80fff8db428627cdd71cad67f5003b",
+    "semantic_hash": "ce80fff8db428627cdd71cad67f5003b"
+  },
+  "python/tests/test_traces_baselines_simulator.py": {
+    "mtime": 1791212916.5935185,
+    "seen": 1791662031.544465,
+    "ast_hash": "be77eaa896af140643401fac40752164",
+    "semantic_hash": "be77eaa896af140643401fac40752164"
+  },
+  "python/tests/test_workload_controller.py": {
+    "mtime": 1791661225.542473,
+    "seen": 1791662031.5444658,
+    "ast_hash": "b5083c78d994c557f20a2a3a31d51212",
+    "semantic_hash": "b5083c78d994c557f20a2a3a31d51212"
+  },
+  "python/tests/test_workload_service.py": {
+    "mtime": 1791197495.9398317,
+    "seen": 1791662031.5444665,
+    "ast_hash": "4ac74421fd24a6599d6fc61b8bb311e1",
+    "semantic_hash": "4ac74421fd24a6599d6fc61b8bb311e1"
+  },
+  "results/phase1/20261005T144022.947527Z-capacity/manifest.json": {
+    "mtime": 1791211778.098949,
+    "seen": 1791662031.5444713,
+    "ast_hash": "730843908c910d385035ee178b697a9d",
+    "semantic_hash": "730843908c910d385035ee178b697a9d"
+  },
+  "results/phase1/20261005T144022.947527Z-capacity/raw_metrics/cpu-api-c2-r0.json": {
+    "mtime": 1791211295.7384632,
+    "seen": 1791662031.5444758,
+    "ast_hash": "093ec0b0cfd4fca4806a6a3b61e9dcdf",
+    "semantic_hash": "093ec0b0cfd4fca4806a6a3b61e9dcdf"
+  },
+  "results/phase1/20261005T144022.947527Z-capacity/raw_metrics/cpu-api-c2-r1.json": {
+    "mtime": 1791211355.7537062,
+    "seen": 1791662031.5444767,
+    "ast_hash": "734a60a939e2028f654fa0e0f47d214d",
+    "semantic_hash": "734a60a939e2028f654fa0e0f47d214d"
+  },
+  "results/phase1/20261005T144022.947527Z-capacity/raw_metrics/cpu-api-c2-r2.json": {
+    "mtime": 1791211415.7666664,
+    "seen": 1791662031.5444772,
+    "ast_hash": "12cddaf03e407f77fd087b9ed5f156dc",
+    "semantic_hash": "12cddaf03e407f77fd087b9ed5f156dc"
+  },
+  "results/phase1/20261005T144022.947527Z-capacity/raw_metrics/memory-api-c2-r0.json": {
+    "mtime": 1791211476.031475,
+    "seen": 1791662031.544478,
+    "ast_hash": "c1a622352ae78a3ce07e9037b86f8f8e",
+    "semantic_hash": "c1a622352ae78a3ce07e9037b86f8f8e"
+  },
+  "results/phase1/20261005T144022.947527Z-capacity/raw_metrics/memory-api-c2-r1.json": {
+    "mtime": 1791211536.0452971,
+    "seen": 1791662031.5444784,
+    "ast_hash": "5975f11279db05e165e41c9d4e2af14d",
+    "semantic_hash": "5975f11279db05e165e41c9d4e2af14d"
+  },
+  "results/phase1/20261005T144022.947527Z-capacity/raw_metrics/memory-api-c2-r2.json": {
+    "mtime": 1791211596.060695,
+    "seen": 1791662031.5444791,
+    "ast_hash": "aa1c8175bf208676996d53a89af9ae31",
+    "semantic_hash": "aa1c8175bf208676996d53a89af9ae31"
+  },
+  "results/phase1/20261005T144022.947527Z-capacity/raw_metrics/queued-api-c2-r0.json": {
+    "mtime": 1791211656.3239655,
+    "seen": 1791662031.5444798,
+    "ast_hash": "3f17858c7a65b3bff76f9f87c376a5ad",
+    "semantic_hash": "3f17858c7a65b3bff76f9f87c376a5ad"
+  },
+  "results/phase1/20261005T144022.947527Z-capacity/raw_metrics/queued-api-c2-r1.json": {
+    "mtime": 1791211716.3363194,
+    "seen": 1791662031.5444803,
+    "ast_hash": "e68d6b42a0526e0db2da374e1c6b47ba",
+    "semantic_hash": "e68d6b42a0526e0db2da374e1c6b47ba"
+  },
+  "results/phase1/20261005T144022.947527Z-capacity/raw_metrics/queued-api-c2-r2.json": {
+    "mtime": 1791211776.3484068,
+    "seen": 1791662031.544481,
+    "ast_hash": "5c2d0b64c6bb0cf6af2abc070207653a",
+    "semantic_hash": "5c2d0b64c6bb0cf6af2abc070207653a"
+  },
+  "results/phase1/20261005T151113.299621Z-seed-42/manifest.json": {
+    "mtime": 1791213073.6506174,
+    "seen": 1791662031.5444815,
+    "ast_hash": "43956c70e5d281ad7436c9ae8eec2273",
+    "semantic_hash": "43956c70e5d281ad7436c9ae8eec2273"
+  },
+  "results/phase1/20261005T151113.299621Z-seed-42/policy_outputs/oracle-exact.json": {
+    "mtime": 1791213073.6100695,
+    "seen": 1791662031.5444822,
+    "ast_hash": "57adacdfb172878e90a47c0e5dbb2122",
+    "semantic_hash": "57adacdfb172878e90a47c0e5dbb2122"
+  },
+  "results/phase1/20261005T151113.299621Z-seed-42/summary.json": {
+    "mtime": 1791213073.6559336,
+    "seen": 1791662031.5444827,
+    "ast_hash": "a225321278c50ffb90573b325a71ebb4",
+    "semantic_hash": "a225321278c50ffb90573b325a71ebb4"
+  },
+  "results/phase2/20261005T140756.643058Z-1000w-500n/core_timings.json": {
+    "mtime": 1791209298.8931751,
+    "seen": 1791662031.5444834,
+    "ast_hash": "88ea060bee4ca884c6b8e20dffd34f9c",
+    "semantic_hash": "88ea060bee4ca884c6b8e20dffd34f9c"
+  },
+  "results/phase2/20261005T140756.643058Z-1000w-500n/manifest.json": {
+    "mtime": 1791209298.927126,
+    "seen": 1791662031.5444841,
+    "ast_hash": "0e55406d4dc2d58e4ba8082718941dc1",
+    "semantic_hash": "0e55406d4dc2d58e4ba8082718941dc1"
+  },
+  "results/phase2/20261005T140756.643058Z-1000w-500n/raw_timings.json": {
+    "mtime": 1791209298.8931236,
+    "seen": 1791662031.5444846,
+    "ast_hash": "ba4ddb8a0d0c750fa560b503d8015e65",
+    "semantic_hash": "ba4ddb8a0d0c750fa560b503d8015e65"
+  },
+  "results/phase2/20261005T140756.643058Z-1000w-500n/summary.json": {
+    "mtime": 1791209298.893959,
+    "seen": 1791662031.5444853,
+    "ast_hash": "e5821137a60eb1ad1e86492e436eaab8",
+    "semantic_hash": "e5821137a60eb1ad1e86492e436eaab8"
+  },
+  "scripts/bootstrap.sh": {
+    "mtime": 1791197161.4909434,
+    "seen": 1791662031.5444858,
+    "ast_hash": "c6ec6a7528807f10c17a2fb462a71aa3",
+    "semantic_hash": "c6ec6a7528807f10c17a2fb462a71aa3"
+  },
+  "scripts/characterize_capacity.sh": {
+    "mtime": 1791197161.5539434,
+    "seen": 1791662031.5444868,
+    "ast_hash": "fae424c5d62ba34a00003f4f08205102",
+    "semantic_hash": "fae424c5d62ba34a00003f4f08205102"
+  },
+  "scripts/run_benchmarks.sh": {
+    "mtime": 1791197161.5869434,
+    "seen": 1791662031.5444872,
+    "ast_hash": "c143a44e7c4184bb320a3ce0a0cc9f6d",
+    "semantic_hash": "c143a44e7c4184bb320a3ce0a0cc9f6d"
+  },
+  "scripts/run_demo.sh": {
+    "mtime": 1791197161.5219433,
+    "seen": 1791662031.5444877,
+    "ast_hash": "a6ff59519fdd01643d78a1f039d8e88d",
+    "semantic_hash": "a6ff59519fdd01643d78a1f039d8e88d"
+  },
+  "workloads/service.py": {
+    "mtime": 1791200641.9767542,
+    "seen": 1791662031.5444884,
+    "ast_hash": "99ef94f9df53d3770f47dabde0b0059f",
+    "semantic_hash": "99ef94f9df53d3770f47dabde0b0059f"
+  },
+  ".github/workflows/ci.yml": {
+    "mtime": 1791204997.6804476,
+    "seen": 1791662031.544489,
+    "ast_hash": "a77239cfed5a3bd8fa350ed6fd251e24",
+    "semantic_hash": "a77239cfed5a3bd8fa350ed6fd251e24"
+  },
+  "CMakeLists.txt": {
+    "mtime": 1791452673.9320958,
+    "seen": 1791662031.5444896,
+    "ast_hash": "74fe0e4775dd69cefd9d380f423b4b1b",
+    "semantic_hash": "74fe0e4775dd69cefd9d380f423b4b1b"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/00_README.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.5444903,
+    "ast_hash": "6c6f4d8713e7855f13e62af2a2b390bd",
+    "semantic_hash": "6c6f4d8713e7855f13e62af2a2b390bd"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/01_PROBLEM_AND_GOALS.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.5444908,
+    "ast_hash": "88e9cf1d40adb57f55cb68b7934a27ec",
+    "semantic_hash": "88e9cf1d40adb57f55cb68b7934a27ec"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/02_SYSTEM_ARCHITECTURE.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.5444915,
+    "ast_hash": "91a9c0c3c7b8636078bd3e09c5299dd5",
+    "semantic_hash": "91a9c0c3c7b8636078bd3e09c5299dd5"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/03_TECH_STACK.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.5444922,
+    "ast_hash": "985a61b6296ef4b236d65c5bbab125b5",
+    "semantic_hash": "985a61b6296ef4b236d65c5bbab125b5"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/04_DOMAIN_MODEL_AND_ALGORITHMS.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.5444927,
+    "ast_hash": "b24e8c12b08e6b707325a3ab476aab33",
+    "semantic_hash": "b24e8c12b08e6b707325a3ab476aab33"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/05_PHASE_1_BASELINE_AND_SIMULATOR.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.5444937,
+    "ast_hash": "113748c5f788596c394d342c9c1c6007",
+    "semantic_hash": "113748c5f788596c394d342c9c1c6007"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/06_PHASE_2_RIGHTSIZING_AND_PLACEMENT.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.5444944,
+    "ast_hash": "9b8ae6b97f6753319f3829023a8479bc",
+    "semantic_hash": "9b8ae6b97f6753319f3829023a8479bc"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/07_PHASE_3_PREDICTIVE_SCALING.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.5444949,
+    "ast_hash": "12e18de88cbfc45d716174a9373fc6eb",
+    "semantic_hash": "12e18de88cbfc45d716174a9373fc6eb"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/08_PHASE_4_SAFE_CONTROL_PLANE.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.5444977,
+    "ast_hash": "0b62eedb1acbc8ab8c165423222363aa",
+    "semantic_hash": "0b62eedb1acbc8ab8c165423222363aa"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/09_PHASE_5_VALIDATION_AND_RELEASE.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.5444984,
+    "ast_hash": "9962d7b74309c8efb3f20144283a6772",
+    "semantic_hash": "9962d7b74309c8efb3f20144283a6772"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/10_TESTING_AND_FAILURE_INJECTION.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.544499,
+    "ast_hash": "6116e8c575d7768da2a48a877e68a8aa",
+    "semantic_hash": "6116e8c575d7768da2a48a877e68a8aa"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/11_BENCHMARKING_AND_METRICS.md": {
+    "mtime": 1791190282.0,
+    "seen": 1791662031.5444996,
+    "ast_hash": "634d14ee47f3ee90679ae24f9068fcec",
+    "semantic_hash": "634d14ee47f3ee90679ae24f9068fcec"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/12_REPOSITORY_STRUCTURE.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.5445,
+    "ast_hash": "49822977efc3809220ac1575a764417e",
+    "semantic_hash": "49822977efc3809220ac1575a764417e"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/13_API_AND_DATA_CONTRACTS.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.544501,
+    "ast_hash": "42ac3b7cd590b6ca187d5529549912ff",
+    "semantic_hash": "42ac3b7cd590b6ca187d5529549912ff"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/14_RESUME_AND_INTERVIEW_EVIDENCE.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.5445025,
+    "ast_hash": "97f77ec56b7e7407d35657e9a3f193ee",
+    "semantic_hash": "97f77ec56b7e7407d35657e9a3f193ee"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/15_DEFINITION_OF_DONE.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.544503,
+    "ast_hash": "8706f7e8814fd74ba3caca209f7cbd24",
+    "semantic_hash": "8706f7e8814fd74ba3caca209f7cbd24"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/16_SECURITY_AND_THREAT_MODEL.md": {
+    "mtime": 1791190340.0,
+    "seen": 1791662031.5445037,
+    "ast_hash": "e56714195b8d82ba7fad7e0883b9df1e",
+    "semantic_hash": "e56714195b8d82ba7fad7e0883b9df1e"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/17_CAPACITY_AND_SLO_MODEL.md": {
+    "mtime": 1791190282.0,
+    "seen": 1791662031.5445044,
+    "ast_hash": "0bdc5a296b777e1064c1c58488d41966",
+    "semantic_hash": "0bdc5a296b777e1064c1c58488d41966"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/18_ARCHITECTURE_VALIDATION_MATRIX.md": {
+    "mtime": 1791190218.0,
+    "seen": 1791662031.544505,
+    "ast_hash": "4f29d94368ec108c1fa100d7bf0e7a28",
+    "semantic_hash": "4f29d94368ec108c1fa100d7bf0e7a28"
+  },
+  "FleetRight_Project_Architecture_v2_10of10_Target/FleetRight_Project_Architecture/SOURCES_AND_REFERENCES.md": {
+    "mtime": 1791190282.0,
+    "seen": 1791662031.5445056,
+    "ast_hash": "404d854d79a34ac54e0860a4b83142ea",
+    "semantic_hash": "404d854d79a34ac54e0860a4b83142ea"
+  },
+  "README.md": {
+    "mtime": 1791459899.292389,
+    "seen": 1791662031.5445063,
+    "ast_hash": "d1dedc3ed7570c170283d837c66ee55f",
+    "semantic_hash": "d1dedc3ed7570c170283d837c66ee55f"
+  },
+  "deploy/kubernetes/fleetright-workload-controller.yaml": {
+    "mtime": 1791470566.6088443,
+    "seen": 1791662031.544507,
+    "ast_hash": "88e25d83375ed181cfb20c700ab93db0",
+    "semantic_hash": "88e25d83375ed181cfb20c700ab93db0"
+  },
+  "deploy/kubernetes/fleetrightworkload-crd.yaml": {
+    "mtime": 1791640682.759239,
+    "seen": 1791662031.5445077,
+    "ast_hash": "e65ffda32da7d8ea3d90713c02f9e97e",
+    "semantic_hash": "e65ffda32da7d8ea3d90713c02f9e97e"
+  },
+  "deploy/kubernetes/kind.yaml": {
+    "mtime": 1791438721.0001407,
+    "seen": 1791662031.5445085,
+    "ast_hash": "5c9ef623cb1482ec9c83c9a1f8f4897b",
+    "semantic_hash": "5c9ef623cb1482ec9c83c9a1f8f4897b"
+  },
+  "deploy/kubernetes/rbac.yaml": {
+    "mtime": 1791639111.5374935,
+    "seen": 1791662031.544509,
+    "ast_hash": "5d646299f6b78c7f83379378ae95251f",
+    "semantic_hash": "5d646299f6b78c7f83379378ae95251f"
+  },
+  "deploy/kubernetes/workloads.yaml": {
+    "mtime": 1791438730.5924063,
+    "seen": 1791662031.5445096,
+    "ast_hash": "12ffa01e3f401288afd004acb2b986cb",
+    "semantic_hash": "12ffa01e3f401288afd004acb2b986cb"
+  },
+  "docker-compose.yml": {
+    "mtime": 1791391980.8305917,
+    "seen": 1791662031.5445101,
+    "ast_hash": "838b0f4e6f15edd73c98efa15f5af86e",
+    "semantic_hash": "838b0f4e6f15edd73c98efa15f5af86e"
+  },
+  "docs/V2_EXECUTION_PROGRESS.md": {
+    "mtime": 1791661563.9650877,
+    "seen": 1791662031.544511,
+    "ast_hash": "0b905d6bef31190d0d86e7375d77ad78",
+    "semantic_hash": "0b905d6bef31190d0d86e7375d77ad78"
+  },
+  "docs/adr/001-deterministic-planner.md": {
+    "mtime": 1791200334.1394227,
+    "seen": 1791662031.5445116,
+    "ast_hash": "30f92287a04c88bb5b91f4868f1e343b",
+    "semantic_hash": "30f92287a04c88bb5b91f4868f1e343b"
+  },
+  "docs/adr/002-cpp-python-boundary.md": {
+    "mtime": 1791200334.1744223,
+    "seen": 1791662031.5445123,
+    "ast_hash": "eaf16f1a2824c31876d07029d37bcfdc",
+    "semantic_hash": "eaf16f1a2824c31876d07029d37bcfdc"
+  },
+  "docs/adr/003-independent-verifier.md": {
+    "mtime": 1791200334.2084222,
+    "seen": 1791662031.544513,
+    "ast_hash": "d765f7785e13a7d91b3cde203f67e3df",
+    "semantic_hash": "d765f7785e13a7d91b3cde203f67e3df"
+  },
+  "docs/adr/004-immutable-snapshots.md": {
+    "mtime": 1791200334.2434218,
+    "seen": 1791662031.5445135,
+    "ast_hash": "2f9de3b482432e54ec4f46c50717da78",
+    "semantic_hash": "2f9de3b482432e54ec4f46c50717da78"
+  },
+  "docs/adr/007-stateless-v1.md": {
+    "mtime": 1791200334.2794216,
+    "seen": 1791662031.5445144,
+    "ast_hash": "ca5e5078e76ee87ed9f09943c0a3a3c9",
+    "semantic_hash": "ca5e5078e76ee87ed9f09943c0a3a3c9"
+  },
+  "docs/adr/008-staged-evacuation-execution.md": {
+    "mtime": 1791645033.6918805,
+    "seen": 1791662031.5445151,
+    "ast_hash": "608dd1efb4ddbebf84cc805669726cb3",
+    "semantic_hash": "608dd1efb4ddbebf84cc805669726cb3"
+  },
+  "docs/benchmark-methodology.md": {
+    "mtime": 1791213026.7927256,
+    "seen": 1791662031.5445156,
+    "ast_hash": "becf4fc5edd191deb1cf7f3bb737ec5f",
+    "semantic_hash": "becf4fc5edd191deb1cf7f3bb737ec5f"
+  },
+  "docs/capacity-model.md": {
+    "mtime": 1791212228.03541,
+    "seen": 1791662031.5445163,
+    "ast_hash": "51479f947f0d9ca415dfe74520e453a3",
+    "semantic_hash": "51479f947f0d9ca415dfe74520e453a3"
+  },
+  "docs/evidence/execution-authority-race-2026-10-08.txt": {
+    "mtime": 1791472992.903799,
+    "seen": 1791662031.5445168,
+    "ast_hash": "b8923e7308d39b3bc56ccca56b0b729d",
+    "semantic_hash": "b8923e7308d39b3bc56ccca56b0b729d"
+  },
+  "docs/evidence/prompt2b-validation-2026-10-10.md": {
+    "mtime": 1791657453.1232643,
+    "seen": 1791662031.5445175,
+    "ast_hash": "1d2e2a7a3a4de17631cb805410fff05c",
+    "semantic_hash": "1d2e2a7a3a4de17631cb805410fff05c"
+  },
+  "docs/implementation.md": {
+    "mtime": 1791651024.6615944,
+    "seen": 1791662031.5445182,
+    "ast_hash": "9c26f9b7e1381b132399222ceb0bd312",
+    "semantic_hash": "9c26f9b7e1381b132399222ceb0bd312"
+  },
+  "docs/limitations.md": {
+    "mtime": 1791657745.2939677,
+    "seen": 1791662031.544519,
+    "ast_hash": "9f7e0d505f30e4236e38b8ec0ecb1868",
+    "semantic_hash": "9f7e0d505f30e4236e38b8ec0ecb1868"
+  },
+  "docs/specialist-review-log.md": {
+    "mtime": 1791472989.526516,
+    "seen": 1791662031.5445197,
+    "ast_hash": "7dc10e2c5fcbbb347cf4078e51dff6cf",
+    "semantic_hash": "7dc10e2c5fcbbb347cf4078e51dff6cf"
+  },
+  "results/phase1/20261005T144022.947527Z-capacity/report.md": {
+    "mtime": 1791211778.0991654,
+    "seen": 1791662031.5445204,
+    "ast_hash": "d52728b3a399d4146d60cbad2f086389",
+    "semantic_hash": "d52728b3a399d4146d60cbad2f086389"
+  },
+  "results/phase1/20261005T151113.299621Z-seed-42/report.md": {
+    "mtime": 1791213073.6560984,
+    "seen": 1791662031.5445209,
+    "ast_hash": "7fb52f3183e330cc098aad90ce95965a",
+    "semantic_hash": "7fb52f3183e330cc098aad90ce95965a"
+  },
+  "results/phase2/20261005T140756.643058Z-1000w-500n/report.md": {
+    "mtime": 1791209298.9273152,
+    "seen": 1791662031.5445216,
+    "ast_hash": "a6b6e567a59c7de196f9bcb907f0635b",
+    "semantic_hash": "a6b6e567a59c7de196f9bcb907f0635b"
+  },
+  "tests/fixtures/docker-execution/compose.yml": {
+    "mtime": 1791646119.294443,
+    "seen": 1791662031.5445223,
+    "ast_hash": "894111bf125062f2652c996a9e7e824b",
+    "semantic_hash": "894111bf125062f2652c996a9e7e824b"
+  }
+}
